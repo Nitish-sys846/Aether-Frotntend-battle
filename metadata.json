@@ -1,0 +1,6 @@
+{
+  "name": "AI Developer Platform Landing Page",
+  "description": "An enterprise-grade, high-performance landing page for a developer platform with an interactive API playground, dynamic pricing engine, responsive bento grid, and mobile-optimized features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
